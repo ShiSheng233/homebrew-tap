@@ -1,8 +1,8 @@
 # Template for Casks/transcriber.rb in ShiSheng233/homebrew-tap.
-# `make release-cask` fills in 1.5.1 and 955f94d4ce7d6faf98db3bc0e50b73357b59a1dbbf4a8caaf92b457c386010e7; see docs/RELEASING.md.
+# `make release-cask` fills in 1.6 and 94e823b6902663f2eda5b3184e770698e2111ed94439ad193ee3311485cf18c0; see docs/RELEASING.md.
 cask "transcriber" do
-  version "1.5.1"
-  sha256 "955f94d4ce7d6faf98db3bc0e50b73357b59a1dbbf4a8caaf92b457c386010e7"
+  version "1.6"
+  sha256 "94e823b6902663f2eda5b3184e770698e2111ed94439ad193ee3311485cf18c0"
 
   url "https://github.com/ShiSheng233/Transcriber/releases/download/v#{version}/Transcriber-#{version}.zip"
   name "Transcriber"
