@@ -1,0 +1,32 @@
+---
+icon: ./mailconnector.png
+description: Connect Apple Mail to ChatGPT and other MCP clients through OpenAI's Secure MCP Tunnel, from your menu bar.
+---
+
+## About
+
+MailConnector is a menu bar app that serves your Apple Mail to MCP clients. It connects out through
+OpenAI's Secure MCP Tunnel, so nothing on your Mac listens on a port. Mail data leaves the machine only
+in answers to requests from your connected MCP clients.
+
+- Reads the Mail index and locally stored messages from the folder you authorize.
+- With Mail automation on, searches Mail.app, opens drafts for you to review and send, and exports
+  attachments to a folder you choose.
+- Reconnects at launch if you quit while connected.
+
+## Setup
+
+1. Create a tunnel in OpenAI Platform and copy its tunnel ID and runtime key.
+2. Open the MailConnector menu, then **Tunnel › Configure Tunnel…**, and paste both.
+3. Under **Apple Mail**, choose **Mail Folder** and select `~/Library/Mail`. Access is read-only.
+4. Choose **Connect Tunnel**, then add the tunnel as a connector in ChatGPT.
+
+<Aside title="Mail automation">
+  Automation lets callers drive Mail.app while connected. It is off by default and turns off again
+  when MailConnector quits.
+</Aside>
+
+<Aside title="Tunnel runtime key">
+  The key is stored in your login keychain, so `brew uninstall --zap` leaves it in place. Use
+  **Tunnel › Forget Tunnel Credentials** first to remove it.
+</Aside>

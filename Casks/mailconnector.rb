@@ -1,6 +1,6 @@
 cask "mailconnector" do
-  version "1.0"
-  sha256 "584e6cbfadacaceb5a2d16a7da21d4a63c37920080af7cdc36d96e69d036b241"
+  version "1.1"
+  sha256 "8d940557b5900919f5f7c91939980d2a1bea5d7cefc431252b8c784b92082c5f"
 
   url "https://github.com/ShiSheng233/MailConnector/releases/download/v#{version}/MailConnector-#{version}.zip"
   name "MailConnector"
