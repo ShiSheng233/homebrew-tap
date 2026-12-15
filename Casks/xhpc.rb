@@ -13,7 +13,7 @@ cask "xhpc" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "XJTLU HPC.app"
   binary "XJTLU HPC.app/Contents/Helpers/xhpc"
