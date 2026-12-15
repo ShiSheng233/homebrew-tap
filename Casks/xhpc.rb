@@ -1,6 +1,6 @@
 cask "xhpc" do
-  version "0.1.0"
-  sha256 "7c032e65c765e8658baa6d2341b6c7f4373d72a2b1c26bee28fb550e7ffce0b5"
+  version "0.1.1"
+  sha256 "fa2c6c12c74756851e40da5303589ba5f6e5dd3696969a31d89b417c2380e4ca"
 
   url "https://github.com/ShiSheng233/xhpc/releases/download/v#{version}/xhpc-#{version}.zip"
   name "XJTLU HPC"
